@@ -22,7 +22,7 @@ The database uses five tables connected by **Foreign Keys** to manage the many-t
 
 ### Entity-Relationship Diagram (ERD)
 
-ERD diagram
+![Gundam Inventory Database ERD](Gundam_Inventory_MySQL_Project.png)
 
 ---
 
@@ -97,4 +97,5 @@ Order by TotalRevenue Desc;
 SELECT
     c.first_name,
     SUM(od.quantity_ordered * od.price_at_sale) AS total_spent_jpy
+
 ...
